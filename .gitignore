@@ -1,0 +1,29 @@
+# Data
+data/
+
+# Outputs
+outputs/
+submissions/
+wandb/
+multirun/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Docs / Notes
+docs/
+
+# Secrets
+.env
+tmp/
